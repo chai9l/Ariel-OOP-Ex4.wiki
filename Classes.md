@@ -46,7 +46,7 @@ All information about the graph and GraphAlgo implementation can be found in the
 | check_if_on_edge| A minor worker function of find_pokemon_edge|
 | load_graph| Loading the graph from the client|
 | drawArrowLine|A function which draws a line|
-| update_agent|A functio|
+| update_agent|This function resets the agent's postion according to the client|
 | paint|A function which defines the GUI|
 | check_if_poke_list_correct|Checking if the pokemon list is indeed the right pokemon list |
 | create_all_list_tuple_permutations|Creating a list which holds all the permutations of a pokemons list using their postion |
