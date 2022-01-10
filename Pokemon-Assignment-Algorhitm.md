@@ -1,6 +1,6 @@
-##**Pokemon Assignment:**
+## **Pokemon Assignment :**
 
-We are iterating through the pokemons and choosing the best Agent for it by a few conditions:
+**We are iterating through the pokemons and choosing the best Agent for it by a few conditions :**
 
 - If the agent is not doing anything we will run a simple shortest_path algorithem from the agent src node to the pokemon src node and get a mininum value 
   of time it takes him to get there for each agent getting the best agent for the job
