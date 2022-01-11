@@ -10,5 +10,5 @@
   check the agent position and do a shortest_path towards the first element of the list and get the time it takes him to do the entire path of the current 
   permutation
 
-- After doing both checks for every agent wether hes not working or is working we will assign to the agent that gave us the minimum time given and update
-  his path.
+- After doing both checks for every agent wether hes not going towards a pokemon or is on a path towards a pokemon we will assign to the agent that gave us 
+  the minimum time given and update his path.
